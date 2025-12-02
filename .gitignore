@@ -1,0 +1,17 @@
+# --- Security (NEVER UPLOAD THESE) ---
+.env
+
+# --- Python System Files ---
+__pycache__/
+*.pyc
+
+# --- Virtual Environment ---
+venv/
+env/
+
+# --- Local Database (Too big to upload) ---
+chroma_db/
+
+# --- IDE Settings (Optional) ---
+.vscode/
+.idea/
